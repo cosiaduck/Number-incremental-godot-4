@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="GeneratorData" format=3 uid="uid://l8324uyiulyv"]
+
+[ext_resource type="Script" uid="uid://bw38rd8at6o7" path="res://generator_data.gd" id="1_ds0di"]
+
+[resource]
+resource_local_to_scene = true
+script = ExtResource("1_ds0di")
+generator_name = "gen 1"
+base_production = 2.0
+base_cost = 10.0
